@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Folders inside the app's private cache that may be handed to other apps:
+  - documents/ : a downloaded document, when you tap "Open" (opened read-only by a PDF reader, Word, etc.)
+  - camera/    : where the camera app saves a photo of a paper document before it is uploaded
+-->
+<paths>
+    <cache-path name="documents" path="documents/" />
+    <cache-path name="camera" path="camera/" />
+</paths>
